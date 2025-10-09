@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="B0E95537-AFD9-776A-0DD2-6E1F7E837705" mainViewID="A09FDC89-100E-5C52-7EB1-765E9D1C111A">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 04:33:37 UTC</createdTime>
+<ownerDesignName>ash</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>
