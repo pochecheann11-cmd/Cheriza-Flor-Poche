@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_2" directorySegmentName="seg_0" id="80F62ECF-2BDF-989B-DA37-9FFA50B946A1">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 05:05:07 UTC</createdTime>
+<ownerDesignName>ash</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<sourcePk>CB449F23-F30F-9AF7-8CE2-1DD4BA7FBBBF</sourcePk>
+<targetPk>BEA54A0B-B28C-077F-B6EC-FA4BB62D884A</targetPk>
+<identifying>false</identifying>
+<nameOnSource>write</nameOnSource>
+<nameOnTarget>written by</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>A8D28591-056F-D4DE-C430-0D1D039F12CA</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>C9AE083C-DF56-3DB7-B82D-E94C94E7BC9C</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
