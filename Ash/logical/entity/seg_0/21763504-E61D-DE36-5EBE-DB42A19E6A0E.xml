@@ -38,8 +38,8 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>10</dataTypeSize>
-<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="BookID" id="59C880C7-5A54-C553-2747-3E4BD61D1C1C">
 <createdBy>Cheriza Flor Poche</createdBy>
@@ -51,8 +51,8 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>10</dataTypeSize>
-<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="BorrowDate" id="F5442EB8-8399-E860-9137-E1079157284E">
 <createdBy>Cheriza Flor Poche</createdBy>
@@ -67,9 +67,9 @@
 <dataTypeSize>10</dataTypeSize>
 <ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="ReturnDate" id="7174EDC3-CD63-8F76-6A7B-E5DE41A07DD2">
+<Attribute name="DueDate" id="3C16B17C-16AA-F536-53A2-848A89A33727">
 <createdBy>Cheriza Flor Poche</createdBy>
-<createdTime>2025-10-09 04:57:08 UTC</createdTime>
+<createdTime>2025-10-09 06:30:23 UTC</createdTime>
 <ownerDesignName>Ash</ownerDesignName>
 <engineerTo>
 <item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
@@ -80,9 +80,9 @@
 <dataTypeSize>10</dataTypeSize>
 <ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="DueDate" id="2F0C61D2-E8D0-6B90-B731-581036979103">
+<Attribute name="ReturnDate" id="49EEE9E7-79E9-DB8B-043A-8617EF6B1BBC">
 <createdBy>Cheriza Flor Poche</createdBy>
-<createdTime>2025-10-09 05:01:19 UTC</createdTime>
+<createdTime>2025-10-09 06:30:54 UTC</createdTime>
 <ownerDesignName>Ash</ownerDesignName>
 <engineerTo>
 <item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
@@ -90,8 +90,8 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>10 CHAR</dataTypeSize>
-<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

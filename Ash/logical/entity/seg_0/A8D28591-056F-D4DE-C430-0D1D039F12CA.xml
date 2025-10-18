@@ -28,7 +28,7 @@
 <dataTypeSize>50</dataTypeSize>
 <ownDataTypeParameters>50,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="FirstName" id="CC755163-ED5C-1888-5AEA-B3ABB21522B6">
+<Attribute name="Name" id="CC755163-ED5C-1888-5AEA-B3ABB21522B6">
 <createdBy>Cheriza Flor Poche</createdBy>
 <createdTime>2025-10-09 04:44:32 UTC</createdTime>
 <ownerDesignName>Ash</ownerDesignName>
@@ -41,9 +41,9 @@
 <dataTypeSize>10</dataTypeSize>
 <ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="LastName" id="E90D4A22-AB1D-AAE6-41CB-4A6E13AEC684">
+<Attribute name="Birthdate" id="11AD4CC5-CE4D-1D2B-5833-BE9FC4CBD141">
 <createdBy>Cheriza Flor Poche</createdBy>
-<createdTime>2025-10-09 04:44:57 UTC</createdTime>
+<createdTime>2025-10-09 06:23:01 UTC</createdTime>
 <ownerDesignName>Ash</ownerDesignName>
 <engineerTo>
 <item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
@@ -54,9 +54,22 @@
 <dataTypeSize>10</dataTypeSize>
 <ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Biography" id="D95404C1-7F45-8086-D743-978C54ABC532">
+<Attribute name="Nationality" id="EB522AFE-B473-19FA-DB35-19B111B50E3F">
 <createdBy>Cheriza Flor Poche</createdBy>
-<createdTime>2025-10-09 04:45:38 UTC</createdTime>
+<createdTime>2025-10-09 06:23:32 UTC</createdTime>
+<ownerDesignName>Ash</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Biography" id="436B3F04-6710-2209-E500-CDBCDCD4D2CF">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 06:24:07 UTC</createdTime>
 <ownerDesignName>Ash</ownerDesignName>
 <engineerTo>
 <item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>

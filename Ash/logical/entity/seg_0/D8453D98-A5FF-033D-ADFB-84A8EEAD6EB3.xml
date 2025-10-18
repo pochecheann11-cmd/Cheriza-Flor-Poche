@@ -28,7 +28,7 @@
 <dataTypeSize>50</dataTypeSize>
 <ownDataTypeParameters>50,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="First Name" id="FF12CC0A-6DEE-F1A4-0E41-4C1E9E24E509">
+<Attribute name="Name" id="FF12CC0A-6DEE-F1A4-0E41-4C1E9E24E509">
 <createdBy>Cheriza Flor Poche</createdBy>
 <createdTime>2025-10-09 04:51:49 UTC</createdTime>
 <ownerDesignName>Ash</ownerDesignName>
@@ -41,9 +41,9 @@
 <dataTypeSize>10</dataTypeSize>
 <ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Last Name" id="D7D63EF4-1702-9F64-2688-0543DDE61762">
+<Attribute name="Course" id="9AC74A71-029D-68AC-E61F-7D179384C3CA">
 <createdBy>Cheriza Flor Poche</createdBy>
-<createdTime>2025-10-09 04:52:05 UTC</createdTime>
+<createdTime>2025-10-09 06:25:19 UTC</createdTime>
 <ownerDesignName>Ash</ownerDesignName>
 <engineerTo>
 <item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
@@ -54,9 +54,9 @@
 <dataTypeSize>10</dataTypeSize>
 <ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Email" id="8345D08B-DCA2-2895-E4A7-1AC1AEE12B57">
+<Attribute name="Year Level" id="EEC8C39B-F0C5-E323-C01B-E36F03BA8A45">
 <createdBy>Cheriza Flor Poche</createdBy>
-<createdTime>2025-10-09 04:52:31 UTC</createdTime>
+<createdTime>2025-10-09 06:25:49 UTC</createdTime>
 <ownerDesignName>Ash</ownerDesignName>
 <engineerTo>
 <item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
@@ -67,14 +67,26 @@
 <dataTypeSize>10</dataTypeSize>
 <ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Phone Number" id="FD96EC9A-1094-E7F2-8CA6-957296C51914">
+<Attribute name="Email" id="EEC4C460-A327-BF73-1BC6-8BFF6380DFF0">
 <createdBy>Cheriza Flor Poche</createdBy>
-<createdTime>2025-10-09 04:52:53 UTC</createdTime>
+<createdTime>2025-10-09 06:26:29 UTC</createdTime>
 <ownerDesignName>Ash</ownerDesignName>
 <engineerTo>
 <item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
 </engineerTo>
-<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Phone Number" id="ED83896B-F73B-99A4-BE1D-5ED58D306D58">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 06:28:13 UTC</createdTime>
+<ownerDesignName>Ash</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>

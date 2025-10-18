@@ -1,0 +1,113 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="21763504-E61D-DE36-5EBE-DB42A19E6A0E" name="BORROWING TRANSACTION">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 04:35:47 UTC</createdTime>
+<ownerDesignName>CHERRY</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="TransactionID" id="A47C0480-0AAD-25F6-6A92-530656D31287">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 04:53:35 UTC</createdTime>
+<ownerDesignName>CHERRY</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="StudentID" id="74C5AE1A-54CF-768F-15A8-5ACAA49D392F">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 04:55:14 UTC</createdTime>
+<ownerDesignName>CHERRY</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="BookID" id="59C880C7-5A54-C553-2747-3E4BD61D1C1C">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 04:56:03 UTC</createdTime>
+<ownerDesignName>CHERRY</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="BorrowDate" id="F5442EB8-8399-E860-9137-E1079157284E">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 04:56:41 UTC</createdTime>
+<ownerDesignName>CHERRY</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DueDate" id="3C16B17C-16AA-F536-53A2-848A89A33727">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 06:30:23 UTC</createdTime>
+<ownerDesignName>CHERRY</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ReturnDate" id="49EEE9E7-79E9-DB8B-043A-8617EF6B1BBC">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 06:30:54 UTC</createdTime>
+<ownerDesignName>CHERRY</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A0F9B18E-A0D1-3DD3-E957-68C9E248046F" name="BORROWING TRANSACTION PK">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 04:54:44 UTC</createdTime>
+<ownerDesignName>CHERRY</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>A47C0480-0AAD-25F6-6A92-530656D31287</attributeRef>
+<attributeRef>74C5AE1A-54CF-768F-15A8-5ACAA49D392F</attributeRef>
+<attributeRef>59C880C7-5A54-C553-2747-3E4BD61D1C1C</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<BusinessInfoDesign class="oracle.dbtools.crest.model.businessinfo.BusinessInfoDesign" name="Business Information" id="BC244243-5BA0-43ED-B922-85D98F73308A">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 04:33:37 UTC</createdTime>
+<ownerDesignName>Ash</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</BusinessInfoDesign>

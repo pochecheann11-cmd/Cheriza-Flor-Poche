@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_6" directorySegmentName="seg_0" id="92958FD7-6E12-8F8C-3CEE-1344F8D057E8">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 05:14:41 UTC</createdTime>
+<ownerDesignName>CHERRY</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<identifying>false</identifying>
+<nameOnSource>do</nameOnSource>
+<nameOnTarget>done by</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>D8453D98-A5FF-033D-ADFB-84A8EEAD6EB3</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>21763504-E61D-DE36-5EBE-DB42A19E6A0E</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

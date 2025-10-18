@@ -67,9 +67,9 @@
 <dataTypeSize>10</dataTypeSize>
 <ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="ReturnDate" id="7174EDC3-CD63-8F76-6A7B-E5DE41A07DD2">
+<Attribute name="DueDate" id="805A8166-B06A-A060-3CB9-AE9E9F1D149F">
 <createdBy>Cheriza Flor Poche</createdBy>
-<createdTime>2025-10-09 04:57:08 UTC</createdTime>
+<createdTime>2025-10-09 12:46:58 UTC</createdTime>
 <ownerDesignName>ash</ownerDesignName>
 <engineerTo>
 <item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
@@ -80,9 +80,9 @@
 <dataTypeSize>10</dataTypeSize>
 <ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="DueDate" id="2F0C61D2-E8D0-6B90-B731-581036979103">
+<Attribute name="ReturnDate" id="A80ABD39-E3F1-963C-EB91-07D1C880D2CA">
 <createdBy>Cheriza Flor Poche</createdBy>
-<createdTime>2025-10-09 05:01:19 UTC</createdTime>
+<createdTime>2025-10-09 12:47:49 UTC</createdTime>
 <ownerDesignName>ash</ownerDesignName>
 <engineerTo>
 <item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
@@ -90,8 +90,8 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>10 CHAR</dataTypeSize>
-<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

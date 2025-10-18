@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="CHERRY" id="47B776EC-1405-D40E-954D-E7974265C275" version="3.5">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 04:33:37 UTC</createdTime>
+<ownerDesignName>Ash</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>47B776EC-1405-D40E-954D-E7974265C275</designId>
+</OSDM_Design>

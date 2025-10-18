@@ -1,0 +1,111 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D8453D98-A5FF-033D-ADFB-84A8EEAD6EB3" name="STUDENT">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 04:35:13 UTC</createdTime>
+<ownerDesignName>CHERRY</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="StudentID" id="A79A4F42-E100-78E7-2967-163970C5491D">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 04:47:05 UTC</createdTime>
+<ownerDesignName>CHERRY</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Name" id="FF12CC0A-6DEE-F1A4-0E41-4C1E9E24E509">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 04:51:49 UTC</createdTime>
+<ownerDesignName>CHERRY</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Course" id="9AC74A71-029D-68AC-E61F-7D179384C3CA">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 06:25:19 UTC</createdTime>
+<ownerDesignName>CHERRY</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Year Level" id="EEC8C39B-F0C5-E323-C01B-E36F03BA8A45">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 06:25:49 UTC</createdTime>
+<ownerDesignName>CHERRY</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Email" id="EEC4C460-A327-BF73-1BC6-8BFF6380DFF0">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 06:26:29 UTC</createdTime>
+<ownerDesignName>CHERRY</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Phone Number" id="ED83896B-F73B-99A4-BE1D-5ED58D306D58">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 06:28:13 UTC</createdTime>
+<ownerDesignName>CHERRY</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="7BF763E0-BB7A-C8DE-BDF0-FB82FF7772BA" name="STUDENT PK">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 04:47:22 UTC</createdTime>
+<ownerDesignName>CHERRY</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>A79A4F42-E100-78E7-2967-163970C5491D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

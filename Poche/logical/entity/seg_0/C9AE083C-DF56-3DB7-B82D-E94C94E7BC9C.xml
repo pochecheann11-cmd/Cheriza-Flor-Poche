@@ -1,0 +1,99 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="C9AE083C-DF56-3DB7-B82D-E94C94E7BC9C" name="BOOK">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 04:34:25 UTC</createdTime>
+<ownerDesignName>Poche</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="BookID" id="3D47C27B-5874-03C5-A60C-EAB72071B480">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 04:42:04 UTC</createdTime>
+<ownerDesignName>Poche</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Title" id="201D9F60-D2AA-2D99-5D23-7782A283E163">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 04:42:28 UTC</createdTime>
+<ownerDesignName>Poche</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ISBN" id="248D4ACE-BDB7-B919-7026-ABEC1D14EFD8">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 04:42:56 UTC</createdTime>
+<ownerDesignName>Poche</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="PublicationYear" id="278C11AC-0046-2907-7545-3F320E3C8A72">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 04:43:22 UTC</createdTime>
+<ownerDesignName>Poche</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Category" id="F96BFAE3-D978-6DAC-783B-B0665536B89C">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 04:43:49 UTC</createdTime>
+<ownerDesignName>Poche</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="BEA54A0B-B28C-077F-B6EC-FA4BB62D884A" name="BOOK PK">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 04:42:24 UTC</createdTime>
+<ownerDesignName>Poche</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>3D47C27B-5874-03C5-A60C-EAB72071B480</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

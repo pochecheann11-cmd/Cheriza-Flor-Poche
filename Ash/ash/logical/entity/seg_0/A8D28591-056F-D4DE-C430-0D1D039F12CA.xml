@@ -54,9 +54,23 @@
 <dataTypeSize>10</dataTypeSize>
 <ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Biography" id="D95404C1-7F45-8086-D743-978C54ABC532">
+<Attribute name="Nationality" id="A4AA99EA-959F-924E-4DDA-34161D4CDCF3">
 <createdBy>Cheriza Flor Poche</createdBy>
-<createdTime>2025-10-09 04:45:38 UTC</createdTime>
+<createdTime>2025-10-09 13:30:38 UTC</createdTime>
+<ownerDesignName>ash</ownerDesignName>
+<engineerTo>
+<item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Biography" id="93BF866B-F10C-C273-9A12-9F50A1847F43">
+<createdBy>Cheriza Flor Poche</createdBy>
+<createdTime>2025-10-09 13:31:07 UTC</createdTime>
 <ownerDesignName>ash</ownerDesignName>
 <engineerTo>
 <item key="F0661C26-BCD6-ABE8-0DC1-E42089FB7824" value="true"/>
